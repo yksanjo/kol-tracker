@@ -1,0 +1,10 @@
+{
+  "name": "kol-tracker",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "snapshot": "node snapshot.mjs",
+    "rank": "node rank.mjs"
+  }
+}
